@@ -6,6 +6,7 @@ public class Moto {
     public int ano;
     public int cilindrada;
     public int quilometragem;
+    public int quilometrosAtuais;
 
     public void infoMoto() {
         System.out.printf("Marca: %s%n", marca);
@@ -13,8 +14,5 @@ public class Moto {
         System.out.printf("Ano: %d%n", ano);
         System.out.printf("Cilindradas: %d%n", cilindrada);
         System.out.printf("Quilometragem: %d%n", quilometragem);
-    }
-    public void kmAtuaisPorDia() {
-        System.out.printf("");
     }
 }
