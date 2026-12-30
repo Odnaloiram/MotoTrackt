@@ -17,10 +17,12 @@ public class Main {
         System.out.print("Insira a cilindrada da moto: ");
         minhaMoto.cilindrada = sc.nextInt();
         System.out.print("Insira os quilometros atuais da moto: ");
-        minhaMoto.quilometrosAtuais = sc.nextInt();
+        minhaMoto.quilometragem = sc.nextInt();
 
         minhaMoto.infoMoto();
 
         sc.close();
     }
+
+
 }
