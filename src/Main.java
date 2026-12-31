@@ -1,4 +1,5 @@
 import Entidades.Moto;
+import Entidades.Abastecimento;
 
 import java.util.Scanner;
 
@@ -30,7 +31,20 @@ public class Main {
         } while (minhaMoto.quilometrosAtuais < minhaMoto.quilometragem);
         minhaMoto.quilometragem = minhaMoto.quilometrosAtuais;
 
+        Abastecimento abastecimentoMoto = new Abastecimento();
+        System.out.print("Insira seus gastos com combustível hoje: R$");
+        abastecimentoMoto.gastoComCombustivel = sc.nextDouble();
+        System.out.print("Insira os litros abastecidos hoje: ");
+        abastecimentoMoto.litrosAbastecidos = sc.nextDouble();
+
+        menuInicialDiario(minhaMoto.quilometrosAtuais, abastecimentoMoto.gastoComCombustivel, abastecimentoMoto.litrosAbastecidos);
+
+
         sc.close();
     }
-
+    public static void menuInicialDiario(int kmAtual, double gastoCombustivel, double litrosAbastecidos) {
+        System.out.printf("Quilometros Atuais: %d%n", kmAtual);
+        System.out.printf("Gastos com combustivel hoje: R$%.2f%n", gastoCombustivel);
+        System.out.printf("Litros abastecidos hoje: %.3f L %n", litrosAbastecidos);
+    }
 }
